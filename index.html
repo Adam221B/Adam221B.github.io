@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Nipun Gunathilake — Electronic & Telecommunication Engineering Undergraduate specializing in Edge AI, MLOps, Cloud DevOps, Embedded IoT, and PCB Design."
+  />
+  <meta name="author" content="Nipun Gunathilake" />
+  <meta name="theme-color" content="#06090f" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nipun Gunathilake | Edge AI, MLOps & Embedded IoT" />
+  <meta
+    property="og:description"
+    content="Electronic & Telecommunication Engineering Undergraduate building Edge AI pipelines, cloud-native MLOps systems, and custom PCB/IoT hardware."
+  />
+  <meta property="og:url" content="https://adam221b.github.io/" />
+
+  <title>Nipun Gunathilake — Edge AI, MLOps &amp; Embedded IoT</title>
+
+  <!-- Inline SVG Favicon (prevents 404 on GitHub Pages) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090e17'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%2322d3ee' stroke-width='2.5' stroke-opacity='0.65'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-size='26' font-weight='700' fill='%2322d3ee'%3ENG%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts (with graceful system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Fixed Engineering Grid & Ambient Glow -->
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--cyan"></div>
+    <div class="bg-glow bg-glow--emerald"></div>
+  </div>
+
+  <!-- Reading / Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Nipun Gunathilake Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7" y="7" width="10" height="10" rx="1.5" />
+            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+          </svg>
+        </span>
+        <span class="brand__text">nipun<span class="accent-cyan">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link nav-link--cta">Contact</a>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Intern @ SLT Digital Lab &middot; Colombo, LK</span>
+          </div>
+
+          <p class="hero__eyebrow mono">&lt;hello world /&gt; — I&rsquo;m</p>
+          <h1 class="hero__name">
+            Nipun <span class="text-gradient">Gunathilake</span>
+          </h1>
+          <p class="hero__title">
+            Electronic &amp; Telecommunication Engineering Undergraduate
+            <span class="hero__sep" aria-hidden="true">|</span>
+            <span class="hero__specialties">Edge AI, MLOps &amp; Embedded IoT</span>
+          </p>
+          <p class="hero__lead">
+            I engineer end-to-end intelligent systems&mdash;from multi-layer custom PCBs and
+            long-range wireless telemetry to quantized Edge AI models and automated cloud CI/CD
+            pipelines.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>View Projects</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/Adam221B"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/nipun-gunathilake"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Engineering System Architecture Visual -->
+        <aside class="hero__visual reveal" aria-label="Core engineering focus summary">
+          <div class="telemetry-card">
+            <div class="telemetry-card__bar">
+              <div class="telemetry-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono telemetry-card__file">system_architecture.cfg</span>
+              <span class="telemetry-badge mono">ACTIVE</span>
+            </div>
+
+            <div class="schematic" aria-hidden="true">
+              <svg class="schematic__svg" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background faint circuit traces -->
+                <path d="M24 44H110L132 66H188" stroke="rgba(148,163,184,0.18)" stroke-width="1.5" />
+                <path d="M24 176H104L128 152H188" stroke="rgba(148,163,184,0.18)" stroke-width="1.5" />
+                <path d="M232 66H288L312 42H396" stroke="rgba(148,163,184,0.18)" stroke-width="1.5" />
+                <path d="M232 152H292L314 174H396" stroke="rgba(148,163,184,0.18)" stroke-width="1.5" />
+
+                <!-- Animated active signal buses -->
+                <path class="signal-trace signal-trace--cyan" d="M110 110H168" stroke="#22d3ee" stroke-width="2" />
+                <path class="signal-trace signal-trace--emerald" d="M252 110H310" stroke="#10b981" stroke-width="2" />
+                <path class="signal-trace signal-trace--cyan-slow" d="M210 38V68" stroke="#22d3ee" stroke-width="1.5" />
+                <path class="signal-trace signal-trace--emerald-slow" d="M210 152V182" stroke="#10b981" stroke-width="1.5" />
+
+                <!-- Node: Embedded / PCB -->
+                <rect x="20" y="76" width="90" height="68" rx="10" fill="#0d1523" stroke="rgba(34,211,238,0.45)" stroke-width="1.5" />
+                <text x="65" y="106" text-anchor="middle" fill="#22d3ee" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">PCB &amp; IoT</text>
+                <text x="65" y="124" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9">ESP32 / LoRa</text>
+
+                <!-- Center Hub: Edge AI -->
+                <rect x="168" y="68" width="84" height="84" rx="14" fill="#101b2d" stroke="#22d3ee" stroke-width="1.75" />
+                <circle cx="210" cy="100" r="10" fill="rgba(34,211,238,0.14)" stroke="#22d3ee" stroke-width="1.4" />
+                <circle cx="210" cy="100" r="3" fill="#10b981" />
+                <text x="210" y="128" text-anchor="middle" fill="#f1f5f9" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">EDGE AI</text>
+                <text x="210" y="142" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="8.5">TinyML / RAG</text>
+
+                <!-- Node: Cloud / MLOps -->
+                <rect x="310" y="76" width="90" height="68" rx="10" fill="#0d1523" stroke="rgba(16,185,129,0.45)" stroke-width="1.5" />
+                <text x="355" y="106" text-anchor="middle" fill="#10b981" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">CLOUD OPS</text>
+                <text x="355" y="124" text-anchor="middle" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="9">AWS / Docker</text>
+
+                <!-- Top & Bottom endpoint labels -->
+                <circle cx="210" cy="34" r="4" fill="#22d3ee" />
+                <text x="210" y="20" text-anchor="middle" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="9">SENSORS &amp; CAM</text>
+
+                <circle cx="210" cy="186" r="4" fill="#10b981" />
+                <text x="210" y="206" text-anchor="middle" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="9">CI/CD &amp; TELEMETRY</text>
+
+                <!-- Solder pad accents -->
+                <circle cx="24" cy="44" r="3" fill="#334155" stroke="#64748b" stroke-width="1" />
+                <circle cx="24" cy="176" r="3" fill="#334155" stroke="#64748b" stroke-width="1" />
+                <circle cx="396" cy="42" r="3" fill="#334155" stroke="#64748b" stroke-width="1" />
+                <circle cx="396" cy="174" r="3" fill="#334155" stroke="#64748b" stroke-width="1" />
+              </svg>
+            </div>
+
+            <div class="telemetry-stats">
+              <div class="telemetry-stat">
+                <span class="telemetry-stat__value">13</span>
+                <span class="telemetry-stat__label mono">Projects</span>
+              </div>
+              <div class="telemetry-stat">
+                <span class="telemetry-stat__value">4-Layer</span>
+                <span class="telemetry-stat__label mono">PCB Design</span>
+              </div>
+              <div class="telemetry-stat">
+                <span class="telemetry-stat__value">-34 dBm</span>
+                <span class="telemetry-stat__label mono">LoRa RSSI</span>
+              </div>
+              <div class="telemetry-stat">
+                <span class="telemetry-stat__value">2 BSc</span>
+                <span class="telemetry-stat__label mono">Dual Track</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">01 // ABOUT ME</span>
+          <h2 class="section-title">Bridging Hardware Precision with Intelligent Software</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <p class="about-card__text">
+              I&rsquo;m an Electrical and Electronic Engineering undergraduate at the
+              <strong>South Eastern University of Sri Lanka</strong>, concurrently pursuing an
+              external BSc. in Information Technology at the
+              <strong>University of Moratuwa</strong>. My work sits at the intersection of
+              embedded hardware, wireless communications, Edge AI, and cloud infrastructure.
+            </p>
+            <p class="about-card__text">
+              Currently training as an <strong>Industrial Training Intern at SLT Digital Lab</strong>
+              in Colombo, I design custom multi-layer PCBs, integrate LoRa-based IoT telemetry
+              architectures, and deploy AI models across constrained edge devices and AWS cloud
+              environments. Previously, I gained hands-on telecom infrastructure experience in
+              GPON/FTTH fiber networks at Sri Lanka Telecom PLC.
+            </p>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <span class="pillar-card__icon pillar-card__icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 0 6h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1 0-6h1V6a4 4 0 0 1 4-4Z" />
+                  <circle cx="12" cy="10" r="1.5" />
+                </svg>
+              </span>
+              <h3>Edge AI &amp; Applied ML</h3>
+              <p>TinyML, RAG assistants, anomaly detection ensembles, and explainable computer vision.</p>
+            </article>
+
+            <article class="pillar-card">
+              <span class="pillar-card__icon pillar-card__icon--emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                </svg>
+              </span>
+              <h3>Cloud &amp; MLOps</h3>
+              <p>Dockerized services, Terraform IaC, AWS EC2/IAM, and GitHub Actions CI/CD automation.</p>
+            </article>
+
+            <article class="pillar-card">
+              <span class="pillar-card__icon pillar-card__icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="6" width="12" height="12" rx="2" />
+                  <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+                </svg>
+              </span>
+              <h3>Embedded IoT &amp; PCB</h3>
+              <p>Altium Designer &amp; KiCad multi-layer layouts, ESP32/RV1106 systems, LoRa WSN &amp; RF.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline Section -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">02 // EXPERIENCE &amp; EDUCATION</span>
+          <h2 class="section-title">Career Path &amp; Academic Background</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Experience 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--active" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card__top">
+                <span class="role-badge role-badge--work mono">Experience</span>
+                <span class="timeline-date mono">Oct 2026 &ndash; Present</span>
+              </div>
+              <h3 class="timeline-card__title">
+                Industrial Training Intern (IoT, Embedded Hardware, Edge AI &amp; PCB Design)
+              </h3>
+              <p class="timeline-card__org">SLT Digital Lab &middot; Colombo</p>
+              <p class="timeline-card__desc">
+                Working on custom PCB layouts, IoT systems, Edge AI integration, and embedded
+                hardware solutions.
+              </p>
+            </div>
+          </article>
+
+          <!-- Experience 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card__top">
+                <span class="role-badge role-badge--work mono">Experience</span>
+                <span class="timeline-date mono">Aug &ndash; Nov 2025 &middot; 3 Months</span>
+              </div>
+              <h3 class="timeline-card__title">Trainee Engineer (Fiber Technology)</h3>
+              <p class="timeline-card__org">Sri Lanka Telecom PLC &middot; Havelock Town, Colombo 5</p>
+              <p class="timeline-card__desc">
+                Performed installation, fault diagnosis, and maintenance of FTTH networks (ONT,
+                IPTV, VoIP), GPON architecture (OLT, ODF, splitters), and optical fiber testing
+                using OTDR, Power Meter, and Fusion Splicer.
+              </p>
+            </div>
+          </article>
+
+          <!-- Education 1 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--edu" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card__top">
+                <span class="role-badge role-badge--edu mono">Education</span>
+                <span class="timeline-date mono">Reading</span>
+              </div>
+              <h3 class="timeline-card__title">
+                BSc. (Hons) in Electrical and Electronic Engineering
+              </h3>
+              <p class="timeline-card__org">South Eastern University of Sri Lanka</p>
+            </div>
+          </article>
+
+          <!-- Education 2 -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--edu" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-card__top">
+                <span class="role-badge role-badge--edu mono">Education</span>
+                <span class="timeline-date mono">External &middot; Reading</span>
+              </div>
+              <h3 class="timeline-card__title">BSc. in Information Technology</h3>
+              <p class="timeline-card__org">University of Moratuwa</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorized Skills Grid Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">03 // TECHNICAL STACK</span>
+          <h2 class="section-title">Skills &amp; Engineering Toolbox</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Edge AI & AI/ML -->
+          <article class="skill-card reveal">
+            <div class="skill-card__header">
+              <span class="skill-card__icon skill-card__icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" />
+                  <circle cx="12" cy="12" r="4" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Edge AI &amp; AI/ML</h3>
+                <span class="skill-card__count mono">11 technologies</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">TensorFlow Lite</li>
+              <li class="tag">TinyML</li>
+              <li class="tag">MobileNetV2</li>
+              <li class="tag">Grad-CAM (XAI)</li>
+              <li class="tag">Python</li>
+              <li class="tag">OpenCV</li>
+              <li class="tag">Scikit-learn</li>
+              <li class="tag">Isolation Forest</li>
+              <li class="tag">Autoencoders</li>
+              <li class="tag">RAG</li>
+              <li class="tag">Google Gemini API</li>
+            </ul>
+          </article>
+
+          <!-- Cloud & DevOps -->
+          <article class="skill-card reveal">
+            <div class="skill-card__header">
+              <span class="skill-card__icon skill-card__icon--emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10Z" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Cloud &amp; DevOps</h3>
+                <span class="skill-card__count mono">8 technologies</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">AWS (EC2, IAM)</li>
+              <li class="tag">Docker</li>
+              <li class="tag">Terraform (IaC)</li>
+              <li class="tag">GitHub Actions CI/CD</li>
+              <li class="tag">Linux CLI</li>
+              <li class="tag">Python Flask</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">MLOps / LLMOps</li>
+            </ul>
+          </article>
+
+          <!-- Embedded Hardware & PCB -->
+          <article class="skill-card reveal">
+            <div class="skill-card__header">
+              <span class="skill-card__icon skill-card__icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Embedded Hardware &amp; PCB</h3>
+                <span class="skill-card__count mono">13 technologies</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Altium Designer</li>
+              <li class="tag">KiCad</li>
+              <li class="tag">EasyEDA</li>
+              <li class="tag">LTspice</li>
+              <li class="tag">ESP32-S3</li>
+              <li class="tag">Arduino</li>
+              <li class="tag">Raspberry Pi</li>
+              <li class="tag">STM32</li>
+              <li class="tag">Luckfox Pico Pro Max (RV1106)</li>
+              <li class="tag">Intermediate PCB Design</li>
+              <li class="tag">Gerber/BOM Generation</li>
+              <li class="tag">Circuit Design</li>
+              <li class="tag">Optical Fiber Communication (GPON/FTTH)</li>
+            </ul>
+          </article>
+
+          <!-- Programming & Engineering Tools -->
+          <article class="skill-card reveal">
+            <div class="skill-card__header">
+              <span class="skill-card__icon skill-card__icon--emerald" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Programming &amp; Engineering Tools</h3>
+                <span class="skill-card__count mono">9 technologies</span>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">C++</li>
+              <li class="tag">C#</li>
+              <li class="tag">Embedded C</li>
+              <li class="tag">Python</li>
+              <li class="tag">MATLAB/Simulink</li>
+              <li class="tag">CST Studio Suite</li>
+              <li class="tag">Wireshark</li>
+              <li class="tag">Cisco Packet Tracer</li>
+              <li class="tag">VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Projects Grid Section -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker mono">04 // FEATURED WORK</span>
+            <h2 class="section-title">Engineering Projects</h2>
+          </div>
+          <p class="projects-count mono" id="projectsCount" aria-live="polite">
+            Showing 13 of 13 projects
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button
+            type="button"
+            class="filter-btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-filter="all"
+          >
+            All <span class="filter-btn__count mono">13</span>
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="edge-ai"
+          >
+            Edge AI &amp; ML <span class="filter-btn__count mono">2</span>
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="cloud-devops"
+          >
+            Cloud &amp; DevOps <span class="filter-btn__count mono">3</span>
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            role="tab"
+            aria-selected="false"
+            data-filter="embedded-iot"
+          >
+            Embedded IoT &amp; PCB <span class="filter-btn__count mono">8</span>
+          </button>
+        </div>
+
+        <!-- Projects Grid (swap individual GitHub URLs with exact repo links anytime) -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- 1. AEGIS Chatbot -->
+          <article class="project-card reveal" data-category="edge-ai">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--ai mono">Edge AI &amp; ML</span>
+              <span class="project-index mono">#01</span>
+            </div>
+            <h3 class="project-card__title">AEGIS Chatbot (RAG-Based AI Assistant)</h3>
+            <p class="project-card__desc">
+              Retrieval-Augmented Generation (RAG) chatbot designed for context-aware intelligent
+              responses and knowledge retrieval.
+            </p>
+            <div class="project-card__tags mono">
+              <span>RAG</span>
+              <span>LLM</span>
+              <span>Python</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View AEGIS Chatbot on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. 433 MHz LoRa Image & Video-Burst Telemetry System -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#02</span>
+            </div>
+            <h3 class="project-card__title">433 MHz LoRa Image &amp; Video-Burst Telemetry System</h3>
+            <p class="project-card__desc">
+              ESP32-CAM &amp; LoRa WSN architecture with a Flask dashboard featuring FSRCNN 4&times;
+              upscaling and frame interpolation, achieving <strong>-34 dBm RSSI</strong> and
+              <strong>0.5% packet loss</strong>.
+            </p>
+            <div class="project-card__tags mono">
+              <span>ESP32-CAM</span>
+              <span>LoRa 433 MHz</span>
+              <span>FSRCNN</span>
+              <span>Flask</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View 433 MHz LoRa Image and Video-Burst Telemetry System on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. PARKWISE -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#03</span>
+            </div>
+            <h3 class="project-card__title">PARKWISE &ndash; AI Parking Management System</h3>
+            <p class="project-card__desc">
+              Intelligent parking system for SLT Staff Car Park integrating SentraAI License Plate
+              Recognition, Google Gemini API, Python backend, web UI, and Google Sheets sync.
+            </p>
+            <div class="project-card__tags mono">
+              <span>SentraAI LPR</span>
+              <span>Gemini API</span>
+              <span>Python</span>
+              <span>Web UI</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View PARKWISE on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Autonomous Pick and Place Robot -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <div class="badge-group">
+                <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+                <span class="status-tag mono">Ongoing</span>
+              </div>
+              <span class="project-index mono">#04</span>
+            </div>
+            <h3 class="project-card__title">Autonomous Pick and Place Robot</h3>
+            <p class="project-card__desc">
+              Developing a Raspberry Pi-based autonomous robotic system for object detection,
+              picking, transportation, and placement with integrated sensors, actuators, and motor
+              drivers.
+            </p>
+            <div class="project-card__tags mono">
+              <span>Raspberry Pi</span>
+              <span>Robotics</span>
+              <span>Computer Vision</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Autonomous Pick and Place Robot on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. IoT-Based Smart Parking System -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#05</span>
+            </div>
+            <h3 class="project-card__title">IoT-Based Smart Parking System (Mini Project)</h3>
+            <p class="project-card__desc">
+              ESP32-based real-time parking slot monitoring and automated gate control using IR
+              sensors, servo motors, LCD, and a remote web dashboard.
+            </p>
+            <div class="project-card__tags mono">
+              <span>ESP32</span>
+              <span>IR Sensors</span>
+              <span>Servo</span>
+              <span>Web Dashboard</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View IoT-Based Smart Parking System on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. SLT Tower IIoT Perimeter Security PCB -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#06</span>
+            </div>
+            <h3 class="project-card__title">SLT Tower IIoT Perimeter Security PCB</h3>
+            <p class="project-card__desc">
+              Custom Altium Designer PCB integrating a LoRa module, LM2596, AMS1117-3.3, and
+              external PIR motion sensor interface.
+            </p>
+            <div class="project-card__tags mono">
+              <span>Altium Designer</span>
+              <span>LoRa</span>
+              <span>LM2596</span>
+              <span>PIR</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View SLT Tower IIoT Perimeter Security PCB on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. 4-Layer Long-Range IoT Camera Controller PCB -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#07</span>
+            </div>
+            <h3 class="project-card__title">4-Layer Long-Range IoT Camera Controller PCB</h3>
+            <p class="project-card__desc">
+              Custom PCB designed around the Luckfox Pico Pro Max (RV1106) and LoRa module.
+            </p>
+            <div class="project-card__tags mono">
+              <span>4-Layer PCB</span>
+              <span>RV1106</span>
+              <span>LoRa</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View 4-Layer Long-Range IoT Camera Controller PCB on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 8. KiCad-Based Hardware Design Projects -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#08</span>
+            </div>
+            <h3 class="project-card__title">KiCad-Based Hardware Design Projects</h3>
+            <p class="project-card__desc">
+              Designed schematics, PCB layouts, and component selection in KiCad for power
+              electronics and RF circuits: Transformerless Power Supply, Motor Controller Board,
+              Varactor-Tuned FM Transmitter, and Custom Buck Converter Design.
+            </p>
+            <div class="project-card__tags mono">
+              <span>KiCad</span>
+              <span>Power Electronics</span>
+              <span>RF Circuits</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View KiCad-Based Hardware Design Projects on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 9. Containerized AI Health Risk Assessment App -->
+          <article class="project-card reveal" data-category="cloud-devops">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--cloud mono">Cloud &amp; DevOps</span>
+              <span class="project-index mono">#09</span>
+            </div>
+            <h3 class="project-card__title">Containerized AI Health Risk Assessment App</h3>
+            <p class="project-card__desc">
+              Random Forest Flask web app containerized with Docker and deployed on an Ubuntu AWS
+              EC2 instance.
+            </p>
+            <div class="project-card__tags mono">
+              <span>Docker</span>
+              <span>AWS EC2</span>
+              <span>Flask</span>
+              <span>Scikit-learn</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Containerized AI Health Risk Assessment App on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 10. Automated Windows Server 2025 IIS Provisioning -->
+          <article class="project-card reveal" data-category="cloud-devops">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--cloud mono">Cloud &amp; DevOps</span>
+              <span class="project-index mono">#10</span>
+            </div>
+            <h3 class="project-card__title">Automated Windows Server 2025 IIS Provisioning</h3>
+            <p class="project-card__desc">
+              Infrastructure-as-Code pipeline using Terraform and GitHub Actions CI/CD to automate
+              AWS EC2 deployment.
+            </p>
+            <div class="project-card__tags mono">
+              <span>Terraform</span>
+              <span>GitHub Actions</span>
+              <span>AWS EC2</span>
+              <span>IIS</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View Automated Windows Server 2025 IIS Provisioning on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 11. AI-Based IoT Sensor Anomaly Detection -->
+          <article class="project-card reveal" data-category="edge-ai">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--ai mono">Edge AI &amp; ML</span>
+              <span class="project-index mono">#11</span>
+            </div>
+            <h3 class="project-card__title">AI-Based IoT Sensor Anomaly Detection</h3>
+            <p class="project-card__desc">
+              Python prototype comparing Isolation Forest, One-Class SVM, and Autoencoder models
+              with majority voting across <strong>10,000 sensor readings</strong>.
+            </p>
+            <div class="project-card__tags mono">
+              <span>Isolation Forest</span>
+              <span>One-Class SVM</span>
+              <span>Autoencoder</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View AI-Based IoT Sensor Anomaly Detection on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 12. AWS Cloud RAG & AI Video Pipeline -->
+          <article class="project-card reveal" data-category="cloud-devops">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--cloud mono">Cloud &amp; DevOps</span>
+              <span class="project-index mono">#12</span>
+            </div>
+            <h3 class="project-card__title">AWS Cloud RAG &amp; AI Video Pipeline</h3>
+            <p class="project-card__desc">
+              Prototype workflow connecting edge/PC image uploads to a cloud-hosted RAG and AI video
+              rendering pipeline on AWS.
+            </p>
+            <div class="project-card__tags mono">
+              <span>AWS</span>
+              <span>RAG</span>
+              <span>LLMOps</span>
+              <span>AI Video</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View AWS Cloud RAG and AI Video Pipeline on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 13. ESP32-S3 Wi-Fi Weather Station PCB -->
+          <article class="project-card reveal" data-category="embedded-iot">
+            <div class="project-card__top">
+              <span class="cat-badge cat-badge--iot mono">Embedded IoT &amp; PCB</span>
+              <span class="project-index mono">#13</span>
+            </div>
+            <h3 class="project-card__title">ESP32-S3 Wi-Fi Weather Station PCB</h3>
+            <p class="project-card__desc">
+              Custom PCB layout designed in Altium Designer for wireless environmental monitoring.
+            </p>
+            <div class="project-card__tags mono">
+              <span>ESP32-S3</span>
+              <span>Altium Designer</span>
+              <span>Wi-Fi IoT</span>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/Adam221B?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+                aria-label="View ESP32-S3 Wi-Fi Weather Station PCB on GitHub"
+              >
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+                <svg class="project-link__arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Training Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker mono">05 // CERTIFICATIONS &amp; TRAINING</span>
+          <h2 class="section-title">Credentials &amp; Continuous Learning</h2>
+        </div>
+
+        <div class="certs-grid">
+          <article class="cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div class="cert-card__body">
+              <div class="cert-card__meta mono">
+                <span class="cert-type">Certification</span>
+                <span>Jun 2025</span>
+              </div>
+              <h3 class="cert-card__title">AI/ML Engineering Stage 1</h3>
+              <p class="cert-card__issuer">SLIIT</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3" />
+              </svg>
+            </div>
+            <div class="cert-card__body">
+              <div class="cert-card__meta mono">
+                <span class="cert-type">Certification</span>
+                <span>Jul 2025</span>
+              </div>
+              <h3 class="cert-card__title">PCB Designing Certification Altium&reg;</h3>
+              <p class="cert-card__issuer">Altium&reg;</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                <line x1="12" y1="20" x2="12.01" y2="20" />
+              </svg>
+            </div>
+            <div class="cert-card__body">
+              <div class="cert-card__meta mono">
+                <span class="cert-type">Training</span>
+                <span>Jul 2025</span>
+              </div>
+              <h3 class="cert-card__title">Wireless Networking Essential Training</h3>
+              <p class="cert-card__issuer">LinkedIn Learning Community</p>
+            </div>
+          </article>
+
+          <article class="cert-card cert-card--ongoing reveal">
+            <div class="cert-card__icon cert-card__icon--emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+              </svg>
+            </div>
+            <div class="cert-card__body">
+              <div class="cert-card__meta mono">
+                <span class="cert-type cert-type--ongoing">Ongoing</span>
+                <span>In Progress</span>
+              </div>
+              <h3 class="cert-card__title">AWS Certified Cloud Practitioner</h3>
+              <p class="cert-card__issuer">Amazon Web Services</p>
+            </div>
+          </article>
+
+          <article class="cert-card reveal">
+            <div class="cert-card__icon cert-card__icon--emerald" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <div class="cert-card__body">
+              <div class="cert-card__meta mono">
+                <span class="cert-type">Hackathon</span>
+                <span>Sep 2024</span>
+              </div>
+              <h3 class="cert-card__title">Participant &ndash; AgniExtreme 1.0 Hackathon</h3>
+              <p class="cert-card__issuer">IEEE Student Branch, SEUSL</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <div class="contact-panel__content">
+          <span class="section-kicker mono">06 // GET IN TOUCH</span>
+          <h2 class="contact-panel__title">Let&rsquo;s Build Something Resilient &amp; Intelligent</h2>
+          <p class="contact-panel__desc">
+            Open to collaborations on Edge AI, embedded hardware, custom PCB design, and cloud
+            MLOps engineering projects. Reach out via email or connect on LinkedIn and GitHub.
+          </p>
+
+          <div class="email-box">
+            <a href="mailto:nipungunathilake2002@gmail.com" class="email-box__address mono" id="emailAddress">
+              nipungunathilake2002@gmail.com
+            </a>
+            <button type="button" class="btn btn--copy" id="copyEmailBtn" aria-label="Copy email address to clipboard">
+              <svg class="icon-copy" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <svg class="icon-check" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span id="copyEmailLabel">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <a href="mailto:nipungunathilake2002@gmail.com" class="contact-link-card">
+            <span class="contact-link-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <div>
+              <span class="contact-link-card__label mono">Email</span>
+              <span class="contact-link-card__value">nipungunathilake2002@gmail.com</span>
+            </div>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/nipun-gunathilake"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link-card"
+          >
+            <span class="contact-link-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+              </svg>
+            </span>
+            <div>
+              <span class="contact-link-card__label mono">LinkedIn</span>
+              <span class="contact-link-card__value">in/nipun-gunathilake</span>
+            </div>
+          </a>
+
+          <a
+            href="https://github.com/Adam221B"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link-card"
+          >
+            <span class="contact-link-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.78 1.05.78 2.12v3.15c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+            </span>
+            <div>
+              <span class="contact-link-card__label mono">GitHub</span>
+              <span class="contact-link-card__value">github.com/Adam221B</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="mono">&copy; <span id="currentYear">2026</span> Nipun Gunathilake. Built with pure HTML, CSS &amp; JS.</p>
+        <a href="#top" class="back-to-top mono">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toastMessage">Email copied to clipboard</span>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
